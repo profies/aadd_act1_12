@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<instituto nombre="IES Virgen de la Paloma" tipo="FP">
+	<ciclo codigo="IFC05" nivel="CFGS" familia="IFC" numero_horas="2000">
+		<nombre_corto>DAM</nombre_corto>
+		<nombre_largo>Técnico Superior en Desarrollo de Aplicaciones Multiplataforma</nombre_largo>
+		<curso numero="1">
+			<modulo id="11" ref="0186">
+				<titulo> Bases de datos</titulo>
+				<numerohoras>205</numerohoras>
+			</modulo>
+			<modulo id="12" ref="0188">
+				<numerohoras>90</numerohoras>
+				<titulo>Entornos de desarrollo </titulo>
+			</modulo>
+			<modulo id="13" ref="0194">
+				<numerohoras>90</numerohoras>
+				<titulo>Formación y orientación laboral</titulo>
+			</modulo>
+			<modulo id="14" ref="0190">
+				<numerohoras>140</numerohoras>
+				<titulo>Lenguaje de marcas y sistemas de gestión de información</titulo>
+			</modulo>
+			<modulo id="14" ref="0189">
+				<numerohoras>270</numerohoras>
+				<titulo>Programación</titulo>
+			</modulo>
+			<modulo id="15" ref="0191">
+				<numerohoras>205</numerohoras>
+				<titulo>Sistemas informáticos</titulo>
+			</modulo>
+		</curso>
+		<curso numero="2">
+			<modulo id="21" ref="0286">
+				<titulo>Acceso a Datos</titulo>
+				<numerohoras>120</numerohoras>
+			</modulo>
+			<modulo id="22" ref="0288">
+				<numerohoras>120</numerohoras>
+				<titulo>Diseño de interfaces</titulo>
+			</modulo>
+			<modulo id="23" ref="0294">
+				<numerohoras>65</numerohoras>
+				<titulo>Empresa e iniciativa emprendedora </titulo>
+			</modulo>
+			<modulo id="24" ref="0290">
+				<numerohoras>80</numerohoras>
+				<titulo>Programación de servicios y procesos</titulo>
+			</modulo>
+			<modulo id="25" ref="0289">
+				<numerohoras>80</numerohoras>
+				<titulo>Programación multimedia y dispositivos móviles</titulo>
+			</modulo>
+			<modulo id="26" ref="0291">
+				<numerohoras>40</numerohoras>
+				<titulo>Inglés técnico para grado superior</titulo>
+			</modulo>
+		</curso>
+	</ciclo>
+	<ciclo codigo="IFC06" nivel="CFGS" familia="IFC" numero_horas="2000">
+		<nombre_corto>DAW</nombre_corto>
+		<nombre_largo>Técnico Superior en Desarrollo de Aplicaciones Web</nombre_largo>
+		<curso numero="1">
+			<modulo id="31" ref="0186">
+				<titulo> Bases de datos</titulo>
+				<numerohoras>205</numerohoras>
+			</modulo>
+			<modulo id="32" ref="0188">
+				<numerohoras>90</numerohoras>
+				<titulo>Entornos de desarrollo </titulo>
+			</modulo>
+			<modulo id="33" ref="0194">
+				<numerohoras>90</numerohoras>
+				<titulo>Formación y orientación laboral</titulo>
+			</modulo>
+			<modulo id="34" ref="0190">
+				<numerohoras>140</numerohoras>
+				<titulo>Lenguaje de marcas y sistemas de gestión de información</titulo>
+			</modulo>
+			<modulo id="34" ref="0189">
+				<numerohoras>270</numerohoras>
+				<titulo>Programación</titulo>
+			</modulo>
+			<modulo id="35" ref="0191">
+				<numerohoras>205</numerohoras>
+				<titulo>Sistemas informáticos</titulo>
+			</modulo>
+		</curso>
+		<curso numero="2">
+			<modulo id="41" ref="0286">
+				<titulo>Desarrollo web en entorno cliente</titulo>
+				<numerohoras>115</numerohoras>
+			</modulo>
+			<modulo id="42" ref="0288">
+				<numerohoras>180</numerohoras>
+				<titulo>Desarrollo web en entorno servidor</titulo>
+			</modulo>
+			<modulo id="43" ref="0294">
+				<numerohoras>85</numerohoras>
+				<titulo>Despliegue de aplicaciones web</titulo>
+			</modulo>
+			<modulo id="44" ref="0290">
+				<numerohoras>115</numerohoras>
+				<titulo>Diseño de interfaces web </titulo>
+			</modulo>
+			<modulo id="45" ref="0289">
+				<numerohoras>30</numerohoras>
+				<titulo>Proyecto de desarrollo de aplicaciones web </titulo>
+			</modulo>
+			<modulo id="46" ref="0291">
+				<numerohoras>40</numerohoras>
+				<titulo>Inglés técnico para grado superior</titulo>
+			</modulo>
+			<modulo id="23" ref="0294">
+				<numerohoras>65</numerohoras>
+				<titulo>Empresa e iniciativa emprendedora </titulo>
+			</modulo>			
+		</curso>
+	</ciclo>	
+</instituto>
