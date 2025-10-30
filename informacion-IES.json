@@ -1,0 +1,196 @@
+{
+  "nombre": "IES Virgen de la Paloma",
+  "tipo": "FP",
+  "ciclo": [
+    {
+      "codigo": "IFC05",
+      "nivel": "CFGS",
+      "familia": "IFC",
+      "numero_horas": "2000",
+      "nombre_corto": "DAM",
+      "nombre_largo": "Técnico Superior en Desarrollo de Aplicaciones Multiplataforma",
+      "curso": [
+        {
+          "numero": "1",
+          "modulo": [
+            {
+              "id": "11",
+              "ref": "0186",
+              "titulo": "Bases de datos",
+              "numerohoras": "205"
+            },
+            {
+              "id": "12",
+              "ref": "0188",
+              "numerohoras": "90",
+              "titulo": "Entornos de desarrollo"
+            },
+            {
+              "id": "13",
+              "ref": "0194",
+              "numerohoras": "90",
+              "titulo": "Formación y orientación laboral"
+            },
+            {
+              "id": "14",
+              "ref": "0190",
+              "numerohoras": "140",
+              "titulo": "Lenguaje de marcas y sistemas de gestión de información"
+            },
+            {
+              "id": "14",
+              "ref": "0189",
+              "numerohoras": "270",
+              "titulo": "Programación"
+            },
+            {
+              "id": "15",
+              "ref": "0191",
+              "numerohoras": "205",
+              "titulo": "Sistemas informáticos"
+            }
+          ]
+        },
+        {
+          "numero": "2",
+          "modulo": [
+            {
+              "id": "21",
+              "ref": "0286",
+              "titulo": "Acceso a Datos",
+              "numerohoras": "120"
+            },
+            {
+              "id": "22",
+              "ref": "0288",
+              "numerohoras": "120",
+              "titulo": "Diseño de interfaces"
+            },
+            {
+              "id": "23",
+              "ref": "0294",
+              "numerohoras": "65",
+              "titulo": "Empresa e iniciativa emprendedora"
+            },
+            {
+              "id": "24",
+              "ref": "0290",
+              "numerohoras": "80",
+              "titulo": "Programación de servicios y procesos"
+            },
+            {
+              "id": "25",
+              "ref": "0289",
+              "numerohoras": "80",
+              "titulo": "Programación multimedia y dispositivos móviles"
+            },
+            {
+              "id": "26",
+              "ref": "0291",
+              "numerohoras": "40",
+              "titulo": "Inglés técnico para grado superior"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "codigo": "IFC06",
+      "nivel": "CFGS",
+      "familia": "IFC",
+      "numero_horas": "2000",
+      "nombre_corto": "DAW",
+      "nombre_largo": "Técnico Superior en Desarrollo de Aplicaciones Web",
+      "curso": [
+        {
+          "numero": "1",
+          "modulo": [
+            {
+              "id": "31",
+              "ref": "0186",
+              "titulo": "Bases de datos",
+              "numerohoras": "205"
+            },
+            {
+              "id": "32",
+              "ref": "0188",
+              "numerohoras": "90",
+              "titulo": "Entornos de desarrollo"
+            },
+            {
+              "id": "33",
+              "ref": "0194",
+              "numerohoras": "90",
+              "titulo": "Formación y orientación laboral"
+            },
+            {
+              "id": "34",
+              "ref": "0190",
+              "numerohoras": "140",
+              "titulo": "Lenguaje de marcas y sistemas de gestión de información"
+            },
+            {
+              "id": "34",
+              "ref": "0189",
+              "numerohoras": "270",
+              "titulo": "Programación"
+            },
+            {
+              "id": "35",
+              "ref": "0191",
+              "numerohoras": "205",
+              "titulo": "Sistemas informáticos"
+            }
+          ]
+        },
+        {
+          "numero": "2",
+          "modulo": [
+            {
+              "id": "41",
+              "ref": "0286",
+              "titulo": "Desarrollo web en entorno cliente",
+              "numerohoras": "115"
+            },
+            {
+              "id": "42",
+              "ref": "0288",
+              "numerohoras": "180",
+              "titulo": "Desarrollo web en entorno servidor"
+            },
+            {
+              "id": "43",
+              "ref": "0294",
+              "numerohoras": "85",
+              "titulo": "Despliegue de aplicaciones web"
+            },
+            {
+              "id": "44",
+              "ref": "0290",
+              "numerohoras": "115",
+              "titulo": "Diseño de interfaces web"
+            },
+            {
+              "id": "45",
+              "ref": "0289",
+              "numerohoras": "30",
+              "titulo": "Proyecto de desarrollo de aplicaciones web"
+            },
+            {
+              "id": "46",
+              "ref": "0291",
+              "numerohoras": "40",
+              "titulo": "Inglés técnico para grado superior"
+            },
+            {
+              "id": "23",
+              "ref": "0294",
+              "numerohoras": "65",
+              "titulo": "Empresa e iniciativa emprendedora"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -19,6 +19,7 @@ import tools.jackson.dataformat.xml.XmlMapper;
 
 public class GestorInstitutoXML {
 	private static final String RUTA_FICHERO_XML = "informacion-IES.xml";
+	private static final String RUTA_FICHERO_JSON = "informacion-IES.json";
 
 	public static void main(String[] args) {
 		GestorInstitutoXML gestor = new GestorInstitutoXML();
@@ -47,7 +48,7 @@ public class GestorInstitutoXML {
 	}
 
 	private void imprimirInstituto() {
-		JsonNode nodoRaiz = obtenerJsonNodeDeFichero(); // El nodo raíz es el nodo "instituto" (y únicamente hay uno).
+		JsonNode nodoRaiz = obtenerJsonNodeDeFicheroJSON(); // El nodo raíz es el nodo "instituto" (y únicamente hay uno).
 		// Obtener los atributos del nodo "instituto"
 		String nombreInstituto = nodoRaiz.path("nombre").asString();
 		String tipoInstituto = nodoRaiz.path("tipo").asString();
@@ -56,7 +57,7 @@ public class GestorInstitutoXML {
 	}
 
 	private void imprimirCiclos() {
-		JsonNode nodoRaiz = obtenerJsonNodeDeFichero();
+		JsonNode nodoRaiz = obtenerJsonNodeDeFicheroJSON();
 		// Obtener los nodos "ciclo"
 		ArrayNode ciclos = convertirJsonNodeEnArrayNode(nodoRaiz.path("ciclo"));
 
@@ -70,7 +71,7 @@ public class GestorInstitutoXML {
 	}
 
 	private void imprimirModulosPrograma() {
-		JsonNode nodoRaiz = obtenerJsonNodeDeFichero();
+		JsonNode nodoRaiz = obtenerJsonNodeDeFicheroJSON();
 
 		// Obtener los nodos "ciclo"
 		ArrayNode ciclos = convertirJsonNodeEnArrayNode(nodoRaiz.path("ciclo"));
@@ -99,10 +100,18 @@ public class GestorInstitutoXML {
 
 	}
 
-	private JsonNode obtenerJsonNodeDeFichero() {
+	private JsonNode obtenerJsonNodeDeFicheroXML() {
 		// Cargar el XML
 		XmlMapper xmlMapper = new XmlMapper();
 		JsonNode root = xmlMapper.readTree(new File(RUTA_FICHERO_XML));
+
+		return root;
+	}
+
+	private JsonNode obtenerJsonNodeDeFicheroJSON() {
+		// Cargar el XML
+		ObjectMapper xmlMapper = new ObjectMapper();
+		JsonNode root = xmlMapper.readTree(new File(RUTA_FICHERO_JSON));
 
 		return root;
 	}
